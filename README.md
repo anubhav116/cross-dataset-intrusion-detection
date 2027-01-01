@@ -51,7 +51,8 @@ Outside Kaggle: `pip install -r requirements.txt`.
 
 ## Files
 
-- `Cyberattack_Cross_Dataset_Classification_Updated_Code.ipynb`: code and outputs
+- `Cyberattack Cross Dataset Classification Updated Code.ipynb`: code and outputs
+- [`dissertation.pdf`](dissertation.pdf): full report (administrative appendices removed)
 - `requirements.txt`: dependencies
 
 ## Data sources
