@@ -1,5 +1,7 @@
 # Cross-Dataset Cyberattack Classification
 
+**Dissertation title:** Cyber Attack Detection through Machine Learning Algorithms Using the CICIoT2023
+
 Can a model trained on one network's attack traffic recognise the same kinds of attack in a different environment?
 Logistic Regression, Random Forest and a bidirectional LSTM are trained on CSE-CIC-IDS2018 (enterprise-style traffic)
 and tested on CICIoT2023 (IoT traffic). MSc Data Science research project, University of Chester, 2026.
